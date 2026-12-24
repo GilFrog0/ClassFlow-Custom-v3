@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wm_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/cf_widget_card_bg"
+    android:padding="14dp">
+
+    <ImageView
+        android:id="@+id/wm_img"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="Мордочка"
+        android:scaleType="fitCenter"
+        android:src="@drawable/widget_mascot_face" />
+</FrameLayout>

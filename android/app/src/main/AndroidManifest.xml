@@ -1,0 +1,581 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+
+    <application
+        android:label="ClassFlow"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_cf_face_main"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/NormalTheme" />
+        </activity>
+
+        <activity-alias
+            android:name=".Icon_face_amber"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_amber"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_aurora"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_aurora"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_autumn"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_autumn"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_blue"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_blue"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_crimson"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_crimson"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_emerald"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_emerald"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_gaming"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_gaming"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_glasses"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_glasses"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_ice"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_ice"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_lavender"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_lavender"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_main"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_main"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_newyear"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_newyear"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_oled_blue"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_oled_blue"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_sakura"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_sakura"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_school"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_school"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_space"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_space"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_titanium"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_titanium"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_white"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_white"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_face_winter"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_face_winter"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_blue"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_blue"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_bw"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_bw"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_crimson"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_crimson"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_emerald"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_emerald"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_gold"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_gold"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_inverted"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_inverted"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_katana_orig"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_katana_orig"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_user_critical_error"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_user_critical_error"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_user_green_clock"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_user_green_clock"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".Icon_user_red_eye"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_cf_user_red_eye"
+            android:label="ClassFlow"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <receiver
+            android:name=".widget.WidgetTemp2x2"
+            android:exported="true"
+            android:label="Температура 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_temp_2x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetSystem4x2"
+            android:exported="true"
+            android:label="Система 4×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_system_4x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetClock2x2"
+            android:exported="true"
+            android:label="Часы 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_clock_2x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetCalendar2x2"
+            android:exported="true"
+            android:label="Календарь 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_calendar_2x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetMascot2x2"
+            android:exported="true"
+            android:label="Мордочка 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_mascot_2x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.Widget2x2"
+            android:exported="true"
+            android:label="Школа 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_2x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.Widget4x2"
+            android:exported="true"
+            android:label="Школа 4×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_4x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.Widget4x4"
+            android:exported="true"
+            android:label="Школа 4×4">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_4x4_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetLock"
+            android:exported="true"
+            android:label="Школа 2×1 Лок">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_lock_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetEventReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.USER_PRESENT" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="com.classflow.classflow.WIDGET_TICK" />
+            </intent-filter>
+        </receiver>
+
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+
+        <activity
+            android:name=".widget.FolderConfigActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".widget.FolderOverlayActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <activity
+            android:name=".widget.MediaConfigActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".widget.VideoPlayerActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <receiver
+            android:name=".widget.WidgetFolder2x2"
+            android:exported="true"
+            android:label="Папка 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_folder_2x2_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetFolder3x3"
+            android:exported="true"
+            android:label="Папка 3×3">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_folder_3x3_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WidgetMedia2x2"
+            android:exported="true"
+            android:label="Галерея 2×2">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.classflow.classflow.MEDIA_PREV" />
+                <action android:name="com.classflow.classflow.MEDIA_NEXT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_media_2x2_info" />
+        </receiver>
+    </application>
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT" />
+            <data android:mimeType="text/plain" />
+        </intent>
+    </queries>
+</manifest>
